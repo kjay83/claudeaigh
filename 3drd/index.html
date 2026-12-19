@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pointe-Noire 3D – Centre-ville &amp; Mpita</title>
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="map"></div>
+
+  <aside id="panel">
+    <button id="btn-collapse" title="Replier / déplier le panneau">–</button>
+    <h1>Pointe-Noire <span>3D</span></h1>
+    <p class="sub">Centre-ville &amp; Mpita · République du Congo</p>
+    <div class="buttons">
+      <button id="btn-tour" title="Visite guidée">▶ Visite</button>
+      <button id="btn-next" title="Étape suivante" disabled>⏭</button>
+      <button id="btn-stop" title="Arrêter la visite" disabled>⏹</button>
+      <button id="btn-daynight" title="Jour / nuit">🌙 Nuit</button>
+      <button id="btn-reset" title="Vue d'ensemble">⌂</button>
+    </div>
+    <div class="more">
+    <h2>Monuments</h2>
+    <ul id="lm-list"></ul>
+    <div class="legend">
+      <span>Hauteur</span>
+      <div class="ramp"></div>
+      <div class="ramp-labels"><span>3 m</span><span>15 m</span><span>30 m+</span></div>
+    </div>
+    <p id="status" class="status">Chargement des données…</p>
+    </div>
+  </aside>
+
+  <aside id="card" hidden>
+    <button id="card-close" aria-label="Fermer">×</button>
+    <div id="card-swatch"></div>
+    <h3 id="card-title"></h3>
+    <dl id="card-facts"></dl>
+    <p id="card-desc"></p>
+  </aside>
+
+  <footer class="credits">
+    Données © contributeurs <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>
+    · Fond <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a>
+    · Hauteurs non renseignées : estimées
+  </footer>
+
+  <script src="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
