@@ -41,8 +41,12 @@ html, body { margin: 0; height: 100%; font-family: "Segoe UI", system-ui, sans-s
 
 .legend { margin-top: 12px; font-size: 11.5px; }
 .legend .ramp { height: 8px; border-radius: 4px; margin: 4px 0 2px; background: var(--ramp); }
-.legend .ramp-labels { display: flex; justify-content: space-between; opacity: .7; }
-.status { font-size: 11.5px; opacity: .6; margin: 10px 0 0; }
+/* Étiquettes positionnées par js/main.js (setRampLegend) selon la valeur de chaque palier */
+.legend .ramp-labels { position: relative; height: 14px; opacity: .7; }
+.legend .ramp-labels span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
+.legend .ramp-labels span:first-child { transform: none; }
+.legend .ramp-labels span:last-child { transform: translateX(-100%); }
+.status { font-size: 11.5px; opacity: .6; margin: 8px 0 0; }
 
 #card { top: 14px; right: 60px; width: 300px; padding: 18px 18px 14px; }
 #card-close { position: absolute; top: 6px; right: 10px; border: 0; background: none; font-size: 22px; cursor: pointer; color: inherit; }
@@ -83,6 +87,7 @@ body.night .lm-label.poi .name { background: rgba(20, 28, 45, .9); color: #e8eef
 body.night .lm-label.ocean .name { color: #7fb2e5; background: none; box-shadow: none; }
 body.night .credits { background: rgba(18, 24, 38, .8); color: #c9d3e3; }
 
+/* Même seuil que NARROW dans js/main.js */
 @media (max-width: 700px) {
   #panel { width: calc(100% - 70px); max-height: 45%; padding: 12px 14px 10px; }
   #panel .sub { margin-bottom: 8px; }

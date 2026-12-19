@@ -3,33 +3,34 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Pointe-Noire 3D v1.0 – Centre-ville &amp; Mpita</title>
+  <title>Pointe-Noire 3D v1.1 – Centre-ville &amp; Mpita</title>
   <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.css">
-  <link rel="stylesheet" href="css/style.css?v=1.0">
+  <link rel="stylesheet" href="css/style.css?v=1.1">
 </head>
 <body>
   <div id="map"></div>
 
   <aside id="panel">
     <button id="btn-collapse" title="Replier / déplier le panneau">–</button>
-    <h1>Pointe-Noire <span>3D</span> <small class="ver">v1.0</small></h1>
+    <h1>Pointe-Noire <span>3D</span> <small class="ver">v1.1</small></h1>
     <p class="sub">Centre-ville &amp; Mpita · République du Congo</p>
     <div class="buttons">
-      <button id="btn-tour" title="Visite guidée">▶ Visite</button>
+      <!-- Activés par js/main.js une fois les données chargées -->
+      <button id="btn-tour" title="Visite guidée" disabled>▶ Visite</button>
       <button id="btn-next" title="Étape suivante" disabled>⏭</button>
       <button id="btn-stop" title="Arrêter la visite" disabled>⏹</button>
-      <button id="btn-daynight" title="Jour / nuit">🌙 Nuit</button>
-      <button id="btn-reset" title="Vue d'ensemble">⌂</button>
+      <button id="btn-daynight" title="Jour / nuit" disabled>🌙 Nuit</button>
+      <button id="btn-reset" title="Vue d'ensemble" disabled>⌂</button>
     </div>
+    <p id="status" class="status">Chargement des données…</p>
     <div class="more">
     <h2>Monuments</h2>
     <ul id="lm-list"></ul>
     <div class="legend">
       <span>Hauteur</span>
       <div class="ramp"></div>
-      <div class="ramp-labels"><span>3 m</span><span>15 m</span><span>30 m+</span></div>
+      <div class="ramp-labels"></div>
     </div>
-    <p id="status" class="status">Chargement des données…</p>
     </div>
   </aside>
 
@@ -48,6 +49,6 @@
   </footer>
 
   <script src="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.js"></script>
-  <script src="js/main.js?v=1.0"></script>
+  <script src="js/main.js?v=1.1"></script>
 </body>
 </html>

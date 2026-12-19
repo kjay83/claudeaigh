@@ -1,5 +1,5 @@
 {
-  "_note": "Monuments mis en valeur. 'osm' = id du bâtiment (way) dans OpenStreetMap ; son emprise est reprise par tools/fetch_osm.py. 'height_src' = verifiee | estimee.",
+  "_note": "Monuments mis en valeur. 'osm' = id du bâtiment (way) dans OpenStreetMap ; son emprise est reprise par tools/fetch_osm.py. 'height_src' = verifiee | estimee. Optionnels : 'year_label' (libellé de 'year', défaut « Année »), 'source' {name, url}.",
   "landmarks": [
     {
       "id": "gare",
@@ -8,6 +8,7 @@
       "height": 14,
       "height_src": "estimee",
       "year": "1934",
+      "year_label": "Inauguration de la ligne",
       "color": "#e8a33d",
       "description": "Terminus océanique du Chemin de fer Congo-Océan (502 km jusqu'à Brazzaville). La ligne est inaugurée le 10 juillet 1934 ; le bâtiment voyageurs, souvent comparé à la gare de Deauville, a été achevé ensuite.",
       "camera": { "zoom": 17.6, "pitch": 62, "bearing": -30 }
@@ -53,7 +54,8 @@
       "height_src": "verifiee",
       "year": "",
       "color": "#ff7a1a",
-      "description": "Plus haut immeuble de Pointe-Noire (82,64 m), longtemps deuxième plus haute tour du Congo après la tour Nabemba de Brazzaville.",
+      "description": "Plus haut immeuble de Pointe-Noire (82,64 m). Avant l'inauguration des tours jumelles de Mpila à Brazzaville (135 m, octobre 2023), seule la tour Nabemba (106 m) la dépassait au Congo.",
+      "source": { "name": "Alwihda Info", "url": "https://www.alwihdainfo.com/congo-deux-tours-jumelles-tronent-desormais-sur-la-ville-de-brazzaville-a127321/" },
       "camera": { "zoom": 16.2, "pitch": 62, "bearing": -40 }
     },
     {
