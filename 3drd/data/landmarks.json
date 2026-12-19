@@ -52,7 +52,7 @@
       "height": 82.64,
       "height_src": "verifiee",
       "year": "",
-      "color": "#2f8fe0",
+      "color": "#ff7a1a",
       "description": "Plus haut immeuble de Pointe-Noire (82,64 m), longtemps deuxième plus haute tour du Congo après la tour Nabemba de Brazzaville.",
       "camera": { "zoom": 16.2, "pitch": 62, "bearing": -40 }
     },
@@ -69,7 +69,7 @@
     },
     {
       "id": "doubletree",
-      "name": "DoubleTree by Hilton Pointe-Noire",
+      "name": "DoubleTree by Hilton PNR",
       "osm": 719388385,
       "height": 30,
       "height_src": "estimee",

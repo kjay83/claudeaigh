@@ -29,16 +29,21 @@
 
   // ---------- Données ----------
   async function loadData() {
+    // 'no-cache' : le navigateur revalide auprès du serveur, une donnée modifiée est donc prise en compte
+    const get = (url) => fetch(url, { cache: 'no-cache' }).then((r) => r.json());
     const [buildings, landmarks, zones, meta] = await Promise.all([
-      fetch('data/buildings.geojson').then((r) => r.json()),
-      fetch('data/landmarks.geojson').then((r) => r.json()),
-      fetch('data/zones.geojson').then((r) => r.json()),
-      fetch('data/landmarks.json').then((r) => r.json()),
+      get('data/buildings.geojson'),
+      get('data/landmarks.geojson'),
+      get('data/zones.geojson'),
+      get('data/landmarks.json'),
     ]);
     const byId = {};
     for (const f of landmarks.features) {
       const m = meta.landmarks.find((l) => l.id === f.properties.lid);
-      byId[m.id] = { ...m, kind: 'landmark', lon: f.properties.cx, lat: f.properties.cy };
+      // landmarks.json fait foi pour la couleur et la hauteur (pas besoin de relancer le script)
+      f.properties.color = m.color;
+      f.properties.h = m.height;
+      byId[m.id] ={ ...m, kind: 'landmark', lon: f.properties.cx, lat: f.properties.cy };
     }
     for (const p of meta.pois) byId[p.id] = { ...p, kind: 'poi' };
 
