@@ -1,0 +1,103 @@
+{
+  "_note": "Monuments mis en valeur. 'osm' = id du bâtiment (way) dans OpenStreetMap ; son emprise est reprise par tools/fetch_osm.py. 'height_src' = verifiee | estimee. Optionnels : 'year_label' (libellé de 'year', défaut « Année »), 'source' {name, url}.",
+  "landmarks": [
+    {
+      "id": "gare",
+      "name": "Gare de Pointe-Noire (CFCO)",
+      "osm": 307300297,
+      "height": 14,
+      "height_src": "estimee",
+      "year": "1934",
+      "year_label": "Inauguration de la ligne",
+      "color": "#e8a33d",
+      "description": "Terminus océanique du Chemin de fer Congo-Océan (502 km jusqu'à Brazzaville). La ligne est inaugurée le 10 juillet 1934 ; le bâtiment voyageurs, souvent comparé à la gare de Deauville, a été achevé ensuite.",
+      "camera": { "zoom": 17.6, "pitch": 62, "bearing": -30 }
+    },
+    {
+      "id": "mairie",
+      "name": "Hôtel de Ville – Mairie centrale",
+      "osm": 399109809,
+      "height": 12,
+      "height_src": "estimee",
+      "year": "",
+      "color": "#d64545",
+      "description": "Siège de la mairie centrale de Pointe-Noire, rue de l'Hôtel de Ville, au cœur du centre administratif.",
+      "camera": { "zoom": 17.8, "pitch": 60, "bearing": 20 }
+    },
+    {
+      "id": "cathedrale",
+      "name": "Cathédrale Notre-Dame de l'Assomption",
+      "osm": 399109797,
+      "height": 18,
+      "height_src": "estimee",
+      "year": "",
+      "color": "#8e6bd6",
+      "description": "Cathédrale catholique du centre-ville, voisine de la mairie.",
+      "camera": { "zoom": 17.6, "pitch": 60, "bearing": 60 }
+    },
+    {
+      "id": "cfco",
+      "name": "Direction du CFCO",
+      "osm": 644753390,
+      "height": 15,
+      "height_src": "estimee",
+      "year": "",
+      "color": "#c97b3a",
+      "description": "Bureaux du Chemin de fer Congo-Océan, à quelques pas de la gare.",
+      "camera": { "zoom": 17.4, "pitch": 58, "bearing": -60 }
+    },
+    {
+      "id": "mayombe",
+      "name": "Tour Mayombe",
+      "osm": 719428984,
+      "height": 82.64,
+      "height_src": "verifiee",
+      "year": "",
+      "color": "#ff7a1a",
+      "description": "Plus haut immeuble de Pointe-Noire (82,64 m). Avant l'inauguration des tours jumelles de Mpila à Brazzaville (135 m, octobre 2023), seule la tour Nabemba (106 m) la dépassait au Congo.",
+      "source": { "name": "Alwihda Info", "url": "https://www.alwihdainfo.com/congo-deux-tours-jumelles-tronent-desormais-sur-la-ville-de-brazzaville-a127321/" },
+      "camera": { "zoom": 16.2, "pitch": 62, "bearing": -40 }
+    },
+    {
+      "id": "eni",
+      "name": "Siège ENI Congo",
+      "osm": 399109784,
+      "height": 24,
+      "height_src": "estimee",
+      "year": "",
+      "color": "#f2c94c",
+      "description": "Bureaux de la filiale congolaise du groupe pétrolier ENI, acteur majeur de l'économie ponténégrine.",
+      "camera": { "zoom": 17.3, "pitch": 62, "bearing": 10 }
+    },
+    {
+      "id": "doubletree",
+      "name": "DoubleTree by Hilton PNR",
+      "osm": 719388385,
+      "height": 30,
+      "height_src": "estimee",
+      "year": "",
+      "color": "#27ae8f",
+      "description": "Grand hôtel international du centre-ville.",
+      "camera": { "zoom": 17.2, "pitch": 64, "bearing": -10 }
+    }
+  ],
+  "pois": [
+    {
+      "id": "marche-mpita",
+      "name": "Marché de Mpita",
+      "lon": 11.8621974,
+      "lat": -4.8096373,
+      "description": "Grand marché populaire du quartier Mpita.",
+      "camera": { "zoom": 17.2, "pitch": 60, "bearing": 30 }
+    },
+    {
+      "id": "atlantique",
+      "name": "Océan Atlantique",
+      "lon": 11.826,
+      "lat": -4.803,
+      "description": "La façade atlantique borde le centre-ville à l'ouest.",
+      "camera": null
+    }
+  ],
+  "tour": ["gare", "cfco", "mairie", "cathedrale", "mayombe", "eni", "doubletree", "marche-mpita"]
+}
